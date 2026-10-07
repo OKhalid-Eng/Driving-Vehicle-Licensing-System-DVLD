@@ -339,6 +339,7 @@
             this.txtPhone.Name = "txtPhone";
             this.txtPhone.Size = new System.Drawing.Size(191, 29);
             this.txtPhone.TabIndex = 23;
+            this.txtPhone.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtPhone_KeyPress);
             this.txtPhone.Validating += new System.ComponentModel.CancelEventHandler(this.txtPhone_Validating);
             // 
             // label12
@@ -608,6 +609,7 @@
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Add/EditPerson";
             this.Load += new System.EventHandler(this.frmAddEditPerson_Load);
+            this.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.frmAddEditPerson_KeyPress);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox11)).EndInit();

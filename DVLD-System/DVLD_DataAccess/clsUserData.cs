@@ -328,7 +328,7 @@ namespace DVLD_DataAccess
             SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString);
 
             string query = @"Delete Users 
-                                where UserID = @UserID";
+                             where UserID = @UserID";
 
             SqlCommand command = new SqlCommand(query, connection);
 

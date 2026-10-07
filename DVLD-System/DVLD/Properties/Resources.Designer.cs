@@ -523,6 +523,36 @@ namespace DVLD.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Gemini_Generated_Image_hcxgcrhcxgcrhcxg {
+            get {
+                object obj = ResourceManager.GetObject("Gemini_Generated_Image_hcxgcrhcxgcrhcxg", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Gemini_Generated_Image_hcxgcrhcxgcrhcxg1 {
+            get {
+                object obj = ResourceManager.GetObject("Gemini_Generated_Image_hcxgcrhcxgcrhcxg1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Gemini_Generated_Image_hcxgcrhcxgcrhcxg2 {
+            get {
+                object obj = ResourceManager.GetObject("Gemini_Generated_Image_hcxgcrhcxgcrhcxg2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap group {
             get {
                 object obj = ResourceManager.GetObject("group", resourceCulture);
