@@ -15,7 +15,7 @@ namespace DVLD.Local_Driving_License
     {
         private clsLocalDrivingApplication _LDLApp;
         private int _LDLAppID;
-
+        private int _LicenseID;
         private int _AppID;
 
         public int LDLAppID
@@ -65,8 +65,15 @@ namespace DVLD.Local_Driving_License
 
         private void _LoadDataOfLDLAppInfo()
         {
+            _LicenseID = _LDLApp.GetActiveLicenseID();
+
+            lblShowLicenseInfo.Enabled = (_LicenseID != -1);
+
             lblDL.Text = _LDLApp.LDLAppID.ToString();
+
             lblClassName.Text = _LDLApp.LicenseClassInfo.ClassName;
+            lblPassedTest.Text = _LDLApp.GetPassedTestCount().ToString() + "/3";
+
             ctrlApplicationBasicInfo1.LoadAppInfo(_LDLApp.ApplicationID);
         }
 
@@ -83,6 +90,16 @@ namespace DVLD.Local_Driving_License
             lblClassName.Text = "[????]";
             lblPassedTest.Text = "0";
             ctrlApplicationBasicInfo1.ResetAppInfo();
+        }
+
+        private void ctrlApplicationBasicInfo1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblShowLicenseInfo_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+
         }
     }
 }

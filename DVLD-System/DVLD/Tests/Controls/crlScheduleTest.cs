@@ -240,11 +240,7 @@ namespace DVLD.Tests.Controls
 
             lblFees.Text = _TestAppointment.PaidFees.ToString();
 
-            //we compare the current date with the appointment date to set the min date.
-            if (DateTime.Compare(DateTime.Now, _TestAppointment.AppointmentDate) < 0)
-                dtpTestDate.MinDate = DateTime.Now;
-            else
-                dtpTestDate.MinDate = _TestAppointment.AppointmentDate;
+            dtpTestDate.MinDate = DateTime.Today;
 
             dtpTestDate.Value = _TestAppointment.AppointmentDate;
 
@@ -311,7 +307,7 @@ namespace DVLD.Tests.Controls
             {
                 _mode = enMode.Update;
                 MessageBox.Show("Data Saved Successfully.", "Saved", MessageBoxButtons.OK, MessageBoxIcon.Information);
-  
+                btnSave.Enabled = false;
             }
             else
                 MessageBox.Show("Error: Data Is not Saved Successfully.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);

@@ -20,8 +20,6 @@ namespace DVLD.Local_Driving_License
         }
 
 
-
-
         private DataTable _dtLDLAPP;
 
 
@@ -86,7 +84,7 @@ namespace DVLD.Local_Driving_License
                 clsLocalDrivingApplication.FindByLDLiD(
                     Convert.ToInt32(dgvLDLApp.CurrentRow.Cells[0].Value)
                 );
-            if (MessageBox.Show($"Are you sure you want to Cancel this Application", "Confirm Delete", MessageBoxButtons.OKCancel, MessageBoxIcon.Information) == DialogResult.OK)
+            if (MessageBox.Show($"Are you sure you want to Cancel this Application", "Confirm Delete", MessageBoxButtons.OKCancel, MessageBoxIcon.Question) == DialogResult.OK)
             {
 
                 if (LDLApp.Cancel())
@@ -178,6 +176,7 @@ namespace DVLD.Local_Driving_License
         {
             frmLocalDrivingLicenseApplicationInfo frm = new frmLocalDrivingLicenseApplicationInfo((int)dgvLDLApp.CurrentRow.Cells[0].Value);
             frm.ShowDialog();
+            _RefreshLDLAPPLList();
         }
 
         private void tsmEditApp_Click(object sender, EventArgs e)
@@ -284,5 +283,7 @@ namespace DVLD.Local_Driving_License
             }
 
         }
+
+      
     }
 }

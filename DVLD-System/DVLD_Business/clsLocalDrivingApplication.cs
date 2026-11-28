@@ -33,6 +33,7 @@ namespace DVLD_Business
         {
             this.LDLAppID = -1;
             this.LicenseClassID = 0;
+
             Mode = enMode.Add;
 
         }
@@ -213,7 +214,10 @@ namespace DVLD_Business
             return clsLicense.GetActiveLicenseIDByPersonID(this.ApplicantPersonID, this.LicenseClassID);
         }
 
-
+        public byte GetPassedTestCount()
+        {
+            return clsTest.GetPassedTestCount(this.LDLAppID);
+        }
         public int IssueLicenseForTheFirtTime(string Notes, int CreatedByUserID)
         {
             int DriverID = -1;
@@ -263,6 +267,8 @@ namespace DVLD_Business
                 return -1;
 
         }
+
+
 
     }
 

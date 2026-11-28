@@ -42,6 +42,7 @@ namespace DVLD.People.Controls
             }
         }
 
+       
         private bool _FilterEnable = true;
 
         public bool FilterEnable

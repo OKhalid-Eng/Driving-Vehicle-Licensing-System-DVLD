@@ -115,7 +115,6 @@
             // lblShowLicenseInfo
             // 
             this.lblShowLicenseInfo.AutoSize = true;
-            this.lblShowLicenseInfo.Enabled = false;
             this.lblShowLicenseInfo.Font = new System.Drawing.Font("Tahoma", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblShowLicenseInfo.Location = new System.Drawing.Point(194, 133);
             this.lblShowLicenseInfo.Name = "lblShowLicenseInfo";
@@ -123,6 +122,7 @@
             this.lblShowLicenseInfo.TabIndex = 71;
             this.lblShowLicenseInfo.TabStop = true;
             this.lblShowLicenseInfo.Text = "Show License Info";
+            this.lblShowLicenseInfo.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.lblShowLicenseInfo_LinkClicked);
             // 
             // pictureBox2
             // 
@@ -196,6 +196,7 @@
             this.ctrlApplicationBasicInfo1.Name = "ctrlApplicationBasicInfo1";
             this.ctrlApplicationBasicInfo1.Size = new System.Drawing.Size(1176, 268);
             this.ctrlApplicationBasicInfo1.TabIndex = 1;
+            this.ctrlApplicationBasicInfo1.Load += new System.EventHandler(this.ctrlApplicationBasicInfo1_Load);
             // 
             // ctrlDrivingLicenseApplicationInfo
             // 

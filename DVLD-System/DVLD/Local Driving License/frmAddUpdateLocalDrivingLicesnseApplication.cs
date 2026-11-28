@@ -56,8 +56,8 @@ namespace DVLD.Local_Driving_License
             cbLicenseClass.SelectedIndex = 0;
 
             lblUserCreated.Text = clsGlobal.CurrentUser.UserName;
-           
-            if (_Mode==enMode.Add)
+
+            if (_Mode == enMode.Add) 
             {
                 lblMode.Text = "New Local Driving License Application";
                 this.Text = "New Local Driving License Application";
@@ -160,7 +160,6 @@ namespace DVLD.Local_Driving_License
         private void ctrlPersonCardWithFilter1_OnPersonSelected(int ID)
         {
             _PersonID = ID;
-
         }
 
         private void frmAddUpdateLocalDrivingLicenseApplication_Load(object sender, EventArgs e)
@@ -190,7 +189,6 @@ namespace DVLD.Local_Driving_License
             {
                 tbAppInfo.Enabled = true;
                 tabControl1.SelectedTab = tbAppInfo;
-
             }
         }
 
@@ -198,5 +196,7 @@ namespace DVLD.Local_Driving_License
         {
             ctrlPersonCardWithFilter1.FilterFocus();
         }
+
+    
     }
 }
