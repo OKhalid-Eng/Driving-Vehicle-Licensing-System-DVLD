@@ -227,6 +227,7 @@
             this.tsmsechduleTests.Name = "tsmsechduleTests";
             this.tsmsechduleTests.Size = new System.Drawing.Size(318, 38);
             this.tsmsechduleTests.Text = "Sechdule &Tests";
+            this.tsmsechduleTests.Click += new System.EventHandler(this.tsmsechduleTests_Click);
             // 
             // tsmScheduleVisionTest
             // 

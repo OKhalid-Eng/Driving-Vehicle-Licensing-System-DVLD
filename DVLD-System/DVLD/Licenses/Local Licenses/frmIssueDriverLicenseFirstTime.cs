@@ -54,7 +54,6 @@ namespace DVLD.Licenses.Local_Licenses
                 MessageBox.Show("Person already has License before with License ID=" + LicenseID.ToString(), "Not Allowed", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 this.Close();
                 return;
-
             }
 
 
