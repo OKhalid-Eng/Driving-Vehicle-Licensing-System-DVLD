@@ -39,6 +39,7 @@ namespace DVLD.Local_Driving_License
                 MessageBox.Show("No Local Driving License Application with L.D.AppID = " + _LDLAppID.ToString(), "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
+            
 
             _LoadDataOfLDLAppInfo();
 

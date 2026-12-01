@@ -36,7 +36,7 @@ namespace DVLD.Licenses.Local_Licenses.Controls
         private void _LoadPersonImage()
         {
             if (_License.DriverInfo.PersonInfo.Gendor == 0)
-                pbPersonImage.Image = Resources.profile_picture1;
+                pbPersonImage.Image = Resources.mal;
             
 
             string ImagePath = _License.DriverInfo.PersonInfo.ImagePath;
@@ -78,6 +78,9 @@ namespace DVLD.Licenses.Local_Licenses.Controls
             _LoadPersonImage();
         }
 
+        private void groupBox1_Enter(object sender, EventArgs e)
+        {
 
+        }
     }
 }

@@ -160,7 +160,7 @@
             this.toolStripMenuItem1,
             this.tsmsechduleTests});
             this.cmsLDLApplication.Name = "cm";
-            this.cmsLDLApplication.Size = new System.Drawing.Size(319, 240);
+            this.cmsLDLApplication.Size = new System.Drawing.Size(319, 212);
             this.cmsLDLApplication.Opening += new System.ComponentModel.CancelEventHandler(this.cmsLDLApplication_Opening);
             // 
             // tsmShowAppDetails
